@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lato', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  color: #2d3436;
+  line-height: 1.8;
+  background: url("https://img.freepik.com/free-photo/waterfall-clean-tourist-blue-flow-asian_1417-1350.jpg") no-repeat center fixed;
+  background-size: cover;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(20, 18, 18, 0.9);
+    display: flex;
+    justify-content: center;
+    padding: 14px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 10;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+nav a {
+  margin: 0 18px;
+  color: #005f73;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #0a9396;
+  text-shadow: 0 0 4px rgba(10, 147, 150, 0.5);
+}
+
+#home {
+  font-weight: bold;
+  color: #003440;
+}
+
+.main {
+  width: 85%;
+  max-width: 1000px;
+  margin: 110px auto 60px;
+  background: linear-gradient(to bottom right, rgba(245, 246, 242, 0.95), rgba(236, 236, 232, 0.85));
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 95, 115, 0.2);
+  back-drop filter:blur(40px);
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+section {
+  position: relative;
+  margin-bottom: 70px;
+  display: grid;
+  grid-template-columns: 200px 1fr; 
+  gap: 40px; 
+  align-items: start;
+}
+
+.main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 220px; 
+  width: 3px; 
+  height: 100%;
+  background: linear-gradient(to bottom, #0a9396, transparent);
+  opacity: 0.6;
+  border-radius: 2px;
+}
+
+.p {
+    position: sticky;
+    top: 90px;
+    background: linear-gradient(135deg, #0077b6, #0a9396);
+    padding: 12px 20px; 
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+}
+
+.p:hover {
+  cursor: pointer;
+  background: linear-gradient(135deg, #0288d1, #0b9e9c);
+}
+
+.content {
+  text-align: justify;
+  margin-bottom: 45px;
+  font-size: 18px;
+  color: #2d3436;
+  line-height: 1.9;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #0077b6, transparent);
+  margin: 50px 0;
+  opacity: 0.6;
+}
+
+::selection {
+  background: #94d2bd;
+  color: #003440;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #0a9396 #eaf4f4;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eaf4f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #0a9396;
+  border-radius: 10px;
+  border: 2px solid #eaf4f4;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #0077b6;
+}
